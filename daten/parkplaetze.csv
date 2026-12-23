@@ -246,7 +246,6 @@
 49.770996;8.470046;4639;R;104;Parkplatz;unbekannt;;;node/1332753792
 49.770435;8.469401;4639;R;37;Parkplatz;kostenlos;20;;way/511639549
 49.771739;8.470365;4639;R;189;Parkplatz;unbekannt;;;way/511639551
-49.774467;8.421553;4680;R;210;Parkplatz;kostenlos;;;way/254616929
 49.855347;8.379883;4782;L;114;Parkplatz;kostenlos;;;way/305439984
 49.866320;8.356502;4805;R;41;Parkplatz;kostenlos;;;way/430230754
 49.863493;8.353617;4805;L;38;Parkplatz;unbekannt;;;way/1314585380
@@ -427,7 +426,7 @@
 49.979995;7.963697;5236;R;80;Parkplatz;kostenlos;;;way/483028869
 49.969981;7.960828;5240;L;89;Parkplatz;kostenlos;;;way/230034683
 49.982288;7.949271;5244;R;279;Parkplatz;unbekannt;;;way/912115210
-49.978293;7.937411;5255;R;144;Parkplatz;kostenlos;;;way/50730870
+49.978147;7.937559;5255;R;127;Parkplatz;unbekannt;;;way/1595545804
 49.969843;7.938714;5256;L;86;Parkplatz;kostenlos;;;way/34009776
 49.978170;7.935834;5256;R;141;Parkplatz;kostenlos;;Kastanienallee;way/50803231
 49.978764;7.933120;5259;R;192;Parkplatz;kostenlos;20;P6 (auf der Lach);way/42784509
@@ -695,14 +694,11 @@
 50.407021;7.599731;5966;R;201;Parkplatz;unbekannt;;Rastplatz Auf der Zeg;way/990508538
 50.398436;7.584383;5970;L;96;Parkplatz;kostenlos;;;way/35804736
 50.401090;7.579458;5974;L;100;Parkplatz;unbekannt;;;way/35313999
-50.400612;7.576218;5976;L;293;Parkplatz;unbekannt;;;way/1131712218
 50.403249;7.577102;5977;L;41;Parkplatz;unbekannt;;;way/170610123
 50.403760;7.576501;5978;L;31;Parkplatz;unbekannt;;;way/93536091
 50.413303;7.581211;5984;R;300;Parkplatz;unbekannt;;;way/1449598730
 50.409575;7.564527;5988;L;262;Parkplatz;unbekannt;8;;way/170351383
 50.410986;7.565878;5989;L;88;Parkplatz;unbekannt;;;way/435001603
-50.411081;7.565503;5989;L;92;Parkplatz;unbekannt;;;node/419111991
-50.411108;7.565865;5989;L;76;Parkplatz;kostenlos;;;node/4329374964
 50.411525;7.564251;5990;L;93;Parkplatz;kostenlos;;Parkplatz an der Mehrzweckhalle;way/435001980
 50.413619;7.553258;5999;L;273;Parkplatz;unbekannt;7;;way/755328244
 50.421573;7.554026;6002;R;179;Parkplatz;unbekannt;;;way/1576018056
